@@ -24,7 +24,11 @@ S. No.	VCC (V)	VB (V)	VE (V)	VC (V)	VBE (V)	VCE (V)	IB (µA)	IC (mA)
 
 
 Simulation Results :
-
+ <img width="766" height="686" alt="WhatsApp Image 2026-12-13 at 9 15 22 PM" src="https://github.com/user-attachments/assets/38d50868-394f-4aaa-b98f-3df79db0bcaa" />
+<img width="766" height="682" alt="WhatsApp Image 2026-12-13 at 9 15 23 PM" src="https://github.com/user-attachments/assets/a5f2de49-7a32-4933-bdfe-deaf4dfe2065" />
+<img width="771" height="678" alt="WhatsApp Image 2026-12-13 at 9 15 23 PM (1)" src="https://github.com/user-attachments/assets/5baa9a48-dc15-4760-bf45-99c13e0dad7e" />
+<img width="762" height="678" alt="WhatsApp Image 2026-12-13 at 9 15 24 PM" src="https://github.com/user-attachments/assets/13132980-d946-4ce5-bbd4-d0eef2f0b5ac" />
+<img width="763" height="673" alt="WhatsApp Image 2026-12-13 at 9 15 24 PM (1)" src="https://github.com/user-attachments/assets/feccf722-cb64-4099-91d9-16cfe82511d0" />
 
 
 Calculated / Verified Values:
